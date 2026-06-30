@@ -1,0 +1,2 @@
+ALTER TABLE users ADD COLUMN bio VARCHAR(1000);
+ALTER TABLE users ADD COLUMN profile_image_base64 TEXT;

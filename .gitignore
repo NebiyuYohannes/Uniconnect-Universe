@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+.idea/
+.vscode/
+
+# Java / Maven
+target/
+*.jar
+*.war
+*.class
+.mvn/
+*.zip
+*.pdf
+~$*

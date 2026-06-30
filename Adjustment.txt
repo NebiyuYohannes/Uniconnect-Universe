@@ -1,0 +1,6 @@
+Admin Service Provider Removal Option
+Admin Post/Listing removal Option
+Admin News removal Option
+Customer To also Upload Their ID and Photo for verification to be a Service Provider
+Admin Dashboard of all registered users, listing, listings, bookings
+Payment structure of uploading payment receipts after booking
