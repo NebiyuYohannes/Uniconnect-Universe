@@ -47,7 +47,7 @@ const ChatPage = () => {
     const fetchContacts = async () => {
         try {
             const token = localStorage.getItem('token');
-            const res = await fetch('http://127.0.0.1:8080/api/chat/contacts', {
+            const res = await fetch(`${import.meta.env.VITE_API_URL || '/api'}/chat/contacts', {
                 headers: { 
                     'Authorization': `Bearer ${token}`,
                     'Content-Type': 'application/json'
@@ -67,7 +67,7 @@ const ChatPage = () => {
     const fetchMessages = async (targetId, silent = false) => {
         try {
             const token = localStorage.getItem('token');
-            const res = await fetch(`http://127.0.0.1:8080/api/chat/history/${targetId}`, {
+            const res = await fetch(`${import.meta.env.VITE_API_URL || '/api'}/chat/history/${targetId}`, {
                 headers: { 
                     'Authorization': `Bearer ${token}`,
                     'Content-Type': 'application/json'
@@ -89,7 +89,7 @@ const ChatPage = () => {
 
         try {
             const token = localStorage.getItem('token');
-            const res = await fetch('http://127.0.0.1:8080/api/chat/send', {
+            const res = await fetch(`${import.meta.env.VITE_API_URL || '/api'}/chat/send', {
                 method: 'POST',
                 headers: { 
                     'Authorization': `Bearer ${token}`,
