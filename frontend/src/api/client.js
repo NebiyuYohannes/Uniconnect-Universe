@@ -1,4 +1,4 @@
-const API_BASE = import.meta.env.VITE_API_URL || '/api';
+const API_BASE = 'https://uniconnect-universe-production.up.railway.app/api';
 
 async function request(path, options = {}) {
   const token = localStorage.getItem('token');
